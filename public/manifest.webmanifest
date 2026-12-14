@@ -1,0 +1,17 @@
+{
+  "name": "Estudo — Central Pessoal",
+  "short_name": "Estudo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#101b30",
+  "description": "Sua central pessoal de estudos.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
